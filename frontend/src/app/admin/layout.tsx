@@ -190,10 +190,8 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
           flexGrow: 1,
           bgcolor: "#f8fafc",
           minHeight: "100vh",
-          ml: { md: `${drawerWidth}px` },
           p: { xs: 2, sm: 3 },
           pt: { xs: isMobile ? 10 : 3, sm: 3 },
-          width: { xs: "100%", md: `calc(100% - ${drawerWidth}px)` },
           overflowY: "auto",
         }}
       >
